@@ -190,7 +190,8 @@ dialog span { position:absolute; right:-8px; top:-18px; width:40px; height:40px;
 }
 [data-theme=ribbon] .character { background-image:url("assets/bow.webp") }
 [data-theme=ribbon] .intro-art .charm { display:none }
-[data-theme=ribbon] #question h1 { font:400 calc(var(--size) * 1.14)/1.01 Vibes,cursive; letter-spacing:0 }
+[data-theme=ribbon] #question h1 { line-height:1.04; letter-spacing:-.025em }
+[data-theme=ribbon] #question h1 em { font-style:normal }
 [data-theme=ribbon] #no { background:#fff0df; border-color:#99163499 }
 [data-theme=ribbon] .answers { margin-top:var(--gap) }
 [data-theme=ribbon] .primary,[data-theme=ribbon] #no { border-radius:4px }
@@ -223,7 +224,7 @@ dialog span { position:absolute; right:-8px; top:-18px; width:40px; height:40px;
   [data-theme=night] #question h1 { font-size:var(--size) }
   [data-theme=ribbon] .sheet { padding:40px 18px }
   [data-theme=ribbon] .character { height:calc(var(--art)*.78); width:calc(var(--art)*1.17) }
-  [data-theme=ribbon] #question h1 { font-size:calc(var(--size)*.96) }
+  [data-theme=ribbon] #question h1 { font-size:min(var(--size),13vw) }
   [data-theme=ribbon] h1 { font-size:calc(var(--size)*.71) }
   [data-theme=ribbon] #wish h1 { font-size:calc(var(--size)*.57) }
   #gift { display:flex; gap:clamp(12px,2.4svh,24px); width:100% }
