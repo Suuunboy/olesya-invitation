@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Три открытки для Олеси</title>
+  <link rel="stylesheet" href="fonts.css">
+  <style>
+    * { box-sizing:border-box }
+    body { margin:0; color:#4f1d2b; background:#fff8f4; font:600 16px/1.6 Manrope,sans-serif }
+    main { width:min(94%,1500px); margin:auto; padding:6vh 0 7vh }
+    h1,h2 { font:600 clamp(40px,5vw,84px)/1 Cormorant,Georgia,serif; text-align:center; letter-spacing:-.03em; margin:0 }
+    em { color:#b51e3a }
+    header p { text-align:center; margin:20px auto 36px; max-width:540px }
+    .gallery { display:grid; grid-template-columns:repeat(3,1fr); gap:clamp(16px,2.4vw,36px) }
+    a { color:inherit; text-decoration:none }
+    article { display:flex; flex-direction:column; gap:14px; align-items:start }
+    article a:first-child { width:100% }
+    img { width:100%; display:block; aspect-ratio:1.6; border-radius:14px; box-shadow:0 10px 24px #60192715; transition:transform .25s }
+    a:hover img { transform:translateY(-5px) }
+    h2 { font-size:clamp(26px,2.7vw,48px); text-align:left; margin-top:10px }
+    p { margin:0 }
+    article p { max-width:41ch; margin-bottom:auto }
+    article a:last-child { color:#ab1b35; padding:6px 0; font-weight:700; border-bottom:1px solid }
+    .story { margin:6vh auto 0; border-top:1px solid #dcb4b1; padding-top:4vh }
+    ol { display:grid; grid-template-columns:repeat(5,1fr); gap:28px; padding:0; margin:24px 0; list-style:none; counter-reset:step }
+    li { counter-increment:step; font-size:15px }
+    li::before { content:"0" counter(step); color:#b51e3a; display:block; font:400 30px Marck,cursive; margin-bottom:6px }
+    @media(max-width:980px) {
+      main { width:min(90%,560px) }
+      .gallery,ol { grid-template-columns:1fr; gap:40px }
+      ol { gap:16px }
+      li::before { display:inline; margin-right:12px; font-size:22px }
+      h2 { font-size:34px }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Три открытки <em>для Олеси</em></h1>
+      <p>Выбери обложку, чтобы пройти все пять страниц. Вернуться к выбору можно кнопкой «Назад» в браузере.</p>
+    </header>
+    <div class="gallery">
+      <article>
+        <a href="index.html"><img src="assets/preview-snow.webp" alt="Два белых медвежонка обнимаются в заснеженном лесу"></a>
+        <h2>Снежные объятия</h2>
+        <p>Акварельные медвежата, мягкий снег и огоньки на ёлках. Самая нежная из трёх открыток.</p>
+        <a href="index.html">Открыть открытку →</a>
+      </article>
+      <article>
+        <a href="index.html?style=night"><img src="assets/preview-night.webp" alt="Золотое созвездие в форме сердца над озером"></a>
+        <h2>Наше созвездие</h2>
+        <p>Звёзды складываются в сердце над зимним озером. Тихая ночь, тёмно-синее небо и тёплый свет в окнах.</p>
+        <a href="index.html?style=night">Открыть открытку →</a>
+      </article>
+      <article>
+        <a href="index.html?style=ribbon"><img src="assets/preview-ribbon.webp" alt="Кремовая открытка с красным атласным бантом"></a>
+        <h2>Алая лента</h2>
+        <p>Кремовая бумага, каллиграфия и объёмный бант. Открытка, которую хочется достать из-под ёлки.</p>
+        <a href="index.html?style=ribbon">Открыть открытку →</a>
+      </article>
+    </div>
+    <div class="story">
+      <h2>Как раскрывается подарок</h2>
+      <ol>
+        <li>«Will you go out with me?» Кнопка No убегает от курсора или пальца, а Yes становится больше.</li>
+        <li>Вова зовёт Олесю кое-куда 15 мая. Она нажимает на календарь и обводит дату сердечком.</li>
+        <li>Появляется пластинка. Теперь понятно, что это концерт, но имя артиста ещё в секрете.</li>
+        <li>«Ты так давно хотела попасть на его концерт… А я запомнил». Осталось открыть конверт.</li>
+        <li>Афиша Thomas Mraz, 15 мая, Москва, VK Stadium. Рядом с ней новогоднее поздравление от Вовы.</li>
+      </ol>
+    </div>
+  </main>
+</body>
+</html>
