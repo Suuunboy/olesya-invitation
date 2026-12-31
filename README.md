@@ -10,7 +10,13 @@
 - [Наше созвездие](ready/Olesya-night.html)
 - [Алая лента](ready/Olesya-ribbon.html)
 
-Для размещения на статическом хостинге достаточно скопировать только выбранный файл и назвать его `index.html`. Сайт не собирает ответы и ничего не отправляет.
+## GitHub Pages
+
+[Открыть приглашение](https://suuunboy.github.io/olesya-invitation/)
+
+При каждом пуше в `main` [GitHub Actions](https://github.com/Suuunboy/olesya-invitation/actions/workflows/pages.yml) запускает `node pack.cjs` и публикует только `ready/Olesya-ribbon.html` под именем `index.html`. Для повторной публикации можно вручную запустить **Publish invitation** на ветке `main`.
+
+Галерея и другие варианты остаются в публичном репозитории. Чтобы сохранить сюрприз, отправьте Олесе ссылку на приглашение. Сайт не собирает ответы и ничего не отправляет.
 
 ## Редактирование
 
